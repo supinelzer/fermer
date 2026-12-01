@@ -16,6 +16,10 @@ body {
     clear: both;
 }
 
+.hidden {
+    display: none;
+}
+
 #header {
     background-color: #2c3524;
     border-bottom: 4px solid #ff5500;
@@ -95,6 +99,22 @@ h2 {
     font-weight: normal;
 }
 
+.back-btn {
+    float: right;
+    background-color: #181c14;
+    color: #ff5500;
+    border: 2px solid #ff5500;
+    padding: 4px 10px;
+    font-size: 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-btn:hover {
+    background-color: #ff5500;
+    color: #000000;
+}
+
 .subtitle {
     color: #9ba88d;
     font-size: 14px;
@@ -113,6 +133,10 @@ h2 {
     padding: 15px;
     margin: 0 10px;
     text-align: center;
+}
+
+.catalog-card {
+    width: 274px;
 }
 
 .card-img {
@@ -169,6 +193,55 @@ h2 {
     color: #a3c266;
     font-weight: bold;
     margin-bottom: 10px;
+}
+
+.btn-play {
+    background-color: #ff5500;
+    color: #000000;
+    font-family: Verdana, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 15px 40px;
+    margin: 15px 0;
+    border: 3px solid #000000;
+    cursor: pointer;
+}
+
+.btn-play:hover {
+    background-color: #ff7733;
+}
+
+.wheel-wrapper {
+    position: relative;
+    width: 240px;
+    height: 240px;
+    margin: 25px auto 15px auto;
+}
+
+.wheel-pointer {
+    position: absolute;
+    top: -18px;
+    left: 50%;
+    margin-left: -12px;
+    font-size: 24px;
+    color: #ff5500;
+    z-index: 10;
+    text-shadow: 0 0 4px #000000;
+}
+
+.wheel {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    border: 5px solid #ff5500;
+    background: conic-gradient(
+        #2d862d 0deg 72deg,
+        #b30000 72deg 144deg,
+        #1a1a1a 144deg 216deg,
+        #b30000 216deg 288deg,
+        #1a1a1a 288deg 360deg
+    );
+    transition: transform 3s cubic-bezier(0.15, 0.85, 0.25, 1);
 }
 
 .roulette-screen {
@@ -238,3 +311,4 @@ h2 {
 .tab-section.active-section {
     display: block;
 }
+
