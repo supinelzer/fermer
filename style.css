@@ -1,10 +1,10 @@
 body {
     margin: 0;
     padding: 0;
-    font-family: Impact, 'Arial Black', sans-serif;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     background-color: #181c14;
     color: #e2e8d5;
-    letter-spacing: 0.5px;
+    font-weight: normal;
 }
 
 .container {
@@ -24,9 +24,10 @@ body {
 
 .logo {
     float: left;
-    font-size: 26px;
+    font-size: 20px;
     color: #ff5500;
     line-height: 45px;
+    font-weight: bold;
 }
 
 .logo-img {
@@ -54,8 +55,8 @@ body {
     background-color: #181c14;
     color: #e2e8d5;
     text-decoration: none;
-    font-size: 16px;
-    padding: 10px 18px;
+    font-size: 14px;
+    padding: 10px 16px;
     border: 2px solid #5c6b4d;
 }
 
@@ -78,23 +79,24 @@ body {
 
 h1 {
     color: #ff5500;
-    font-size: 36px;
+    font-size: 28px;
     margin-bottom: 5px;
+    font-weight: normal;
 }
 
 h2 {
     color: #a3c266;
-    font-size: 24px;
+    font-size: 20px;
     border-bottom: 2px solid #3d4a32;
     padding-bottom: 8px;
     margin-top: 40px;
     text-align: left;
+    font-weight: normal;
 }
 
 .subtitle {
-    font-family: Arial, sans-serif;
     color: #9ba88d;
-    font-size: 15px;
+    font-size: 14px;
     margin-bottom: 25px;
 }
 
@@ -122,21 +124,21 @@ h2 {
 
 .card h3 {
     color: #ffffff;
-    font-size: 22px;
+    font-size: 18px;
     margin: 12px 0 8px 0;
 }
 
 .card p {
-    font-family: Arial, sans-serif;
-    font-size: 14px;
+    font-size: 13px;
     color: #b8c4ab;
     height: 45px;
 }
 
 .price {
-    font-size: 20px;
+    font-size: 17px;
     color: #a3c266;
     margin: 10px 0;
+    font-weight: bold;
 }
 
 .btn {
@@ -144,8 +146,9 @@ h2 {
     background-color: #ff5500;
     color: #000000;
     text-decoration: none;
-    font-size: 17px;
-    padding: 10px 25px;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 10px 22px;
     border: 2px solid #000000;
 }
 
@@ -161,15 +164,13 @@ h2 {
 }
 
 .bet-box p {
-    font-family: Arial, sans-serif;
-    font-size: 15px;
+    font-size: 14px;
     margin-bottom: 15px;
 }
 
 .bet-table {
     width: 100%;
     border-collapse: collapse;
-    font-family: Arial, sans-serif;
 }
 
 .bet-table th {
@@ -177,8 +178,7 @@ h2 {
     color: #ff5500;
     padding: 12px;
     border: 1px solid #5c6b4d;
-    font-family: Impact, sans-serif;
-    font-size: 17px;
+    font-size: 15px;
 }
 
 .bet-table td {
@@ -192,9 +192,9 @@ h2 {
     background-color: #a3c266;
     color: #000000;
     text-decoration: none;
-    font-family: Impact, sans-serif;
+    font-weight: bold;
     padding: 6px 14px;
-    font-size: 14px;
+    font-size: 13px;
 }
 
 .btn-small:hover {
@@ -207,7 +207,7 @@ h2 {
     text-align: center;
     padding: 15px 0;
     margin-top: 40px;
-    font-family: Arial, sans-serif;
-    font-size: 13px;
+    font-size: 12px;
     color: #76826a;
 }
+
