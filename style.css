@@ -24,7 +24,7 @@ body {
 
 .logo {
     float: left;
-    font-size: 20px;
+    font-size: 19px;
     color: #ff5500;
     line-height: 45px;
     font-weight: bold;
@@ -47,7 +47,7 @@ body {
 
 .menu li {
     float: left;
-    margin-left: 10px;
+    margin-left: 8px;
 }
 
 .menu a {
@@ -55,8 +55,8 @@ body {
     background-color: #181c14;
     color: #e2e8d5;
     text-decoration: none;
-    font-size: 14px;
-    padding: 10px 16px;
+    font-size: 13px;
+    padding: 10px 14px;
     border: 2px solid #5c6b4d;
 }
 
@@ -70,6 +70,7 @@ body {
     background-color: #ff5500;
     color: #000000;
     border-color: #ff5500;
+    font-weight: bold;
 }
 
 #content {
@@ -79,14 +80,14 @@ body {
 
 h1 {
     color: #ff5500;
-    font-size: 28px;
+    font-size: 26px;
     margin-bottom: 5px;
     font-weight: normal;
 }
 
 h2 {
     color: #a3c266;
-    font-size: 20px;
+    font-size: 19px;
     border-bottom: 2px solid #3d4a32;
     padding-bottom: 8px;
     margin-top: 40px;
@@ -124,7 +125,7 @@ h2 {
 
 .card h3 {
     color: #ffffff;
-    font-size: 18px;
+    font-size: 17px;
     margin: 12px 0 8px 0;
 }
 
@@ -135,7 +136,7 @@ h2 {
 }
 
 .price {
-    font-size: 17px;
+    font-size: 16px;
     color: #a3c266;
     margin: 10px 0;
     font-weight: bold;
@@ -146,7 +147,7 @@ h2 {
     background-color: #ff5500;
     color: #000000;
     text-decoration: none;
-    font-size: 14px;
+    font-size: 13px;
     font-weight: bold;
     padding: 10px 22px;
     border: 2px solid #000000;
@@ -156,49 +157,68 @@ h2 {
     background-color: #ff7733;
 }
 
-.bet-box {
+.casino-box {
     background-color: #23291d;
     border: 3px solid #ff5500;
-    padding: 20px;
+    padding: 25px;
     margin-top: 20px;
 }
 
-.bet-box p {
-    font-size: 14px;
-    margin-bottom: 15px;
-}
-
-.bet-table {
-    width: 100%;
-    border-collapse: collapse;
-}
-
-.bet-table th {
-    background-color: #36402c;
-    color: #ff5500;
-    padding: 12px;
-    border: 1px solid #5c6b4d;
-    font-size: 15px;
-}
-
-.bet-table td {
-    padding: 12px;
-    border: 1px solid #5c6b4d;
-    font-size: 14px;
-}
-
-.btn-small {
-    display: inline-block;
-    background-color: #a3c266;
-    color: #000000;
-    text-decoration: none;
+.balance-text {
+    font-size: 20px;
+    color: #a3c266;
     font-weight: bold;
-    padding: 6px 14px;
-    font-size: 13px;
+    margin-bottom: 10px;
 }
 
-.btn-small:hover {
-    background-color: #ff5500;
+.roulette-screen {
+    background-color: #11140e;
+    border: 3px dashed #ff5500;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 25px;
+    margin: 20px auto;
+    width: 80%;
+}
+
+.casino-controls {
+    margin-top: 15px;
+}
+
+.btn-casino {
+    color: #ffffff;
+    font-family: Verdana, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 12px 18px;
+    margin: 5px;
+    border: 2px solid #ffffff;
+    cursor: pointer;
+}
+
+.btn-casino.red {
+    background-color: #b30000;
+}
+
+.btn-casino.red:hover {
+    background-color: #e60000;
+}
+
+.btn-casino.black {
+    background-color: #1a1a1a;
+}
+
+.btn-casino.black:hover {
+    background-color: #333333;
+}
+
+.btn-casino.green {
+    background-color: #2d862d;
+}
+
+.btn-casino.green:hover {
+    background-color: #39ac39;
 }
 
 #footer {
