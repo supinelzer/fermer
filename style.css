@@ -220,27 +220,22 @@ h2 {
 
 .wheel-pointer {
     position: absolute;
-    top: -18px;
+    top: -20px;
     left: 50%;
-    margin-left: -12px;
-    font-size: 24px;
+    margin-left: -14px;
+    font-size: 28px;
     color: #ff5500;
     z-index: 10;
     text-shadow: 0 0 4px #000000;
 }
 
-.wheel {
+.wheel-svg {
+    display: block;
     width: 230px;
     height: 230px;
+    margin: 0 auto;
     border-radius: 50%;
     border: 5px solid #ff5500;
-    background: conic-gradient(
-        #2d862d 0deg 72deg,
-        #b30000 72deg 144deg,
-        #1a1a1a 144deg 216deg,
-        #b30000 216deg 288deg,
-        #1a1a1a 288deg 360deg
-    );
     transition: transform 3s cubic-bezier(0.15, 0.85, 0.25, 1);
 }
 
@@ -311,4 +306,3 @@ h2 {
 .tab-section.active-section {
     display: block;
 }
-
