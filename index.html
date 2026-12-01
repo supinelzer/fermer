@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>ООО «Свинский Капитализм» — Ферма будущего</title>
+    <title>ПОДПОЛЬНЫЙ ХЛЕВ — Биржа скота и ставок</title>
     <link rel="stylesheet" type="text/css" href="style.css">
 </head>
 <body>
@@ -10,51 +10,97 @@
     <div id="header">
         <div class="container">
             <div class="logo">
-                <img src="https://flaticon.com" alt="Свинья" class="logo-img">
-                <span>ООО «СВИНСКИЙ КАПИТАЛИЗМ»</span>
+                <img src="logo.jpg" alt="Лого" class="logo-img">
+                <span>ПОДПОЛЬНЫЙ ХЛЕВ 24/7</span>
             </div>
 
             <ul class="menu">
-                <li><a href="index.html" class="active">Хлев</a></li>
-                <li><a href="pigs.html">Сотрудники</a></li>
-                <li><a href="meat.html">Выпускной</a></li>
-                <li><a href="credits.html">Ипотека на сарай</a></li>
+                <li><a href="index.html" class="active">Скотный двор</a></li>
+                <li><a href="#stroyka">Сараи и Сено</a></li>
+                <li><a href="#stavki">Свиные бега</a></li>
             </ul>
             <div class="clear"></div>
         </div>
     </div>
 
     <div id="content" class="container">
-        <h1>Добро пожаловать в эффективный агробизнес!</h1>
-        <p class="subtitle">Наши животные не знают о существовании шашлыка и искренне верят, что работают в IT-стартапе.</p>
+        <h1>ЧЕРНЫЙ РЫНОК ЖИВОТНОВОДСТВА</h1>
+        <p class="subtitle">Покупай скот, бери сараи в лизинг и ставь последние деньги на забег хряков.</p>
 
-        <div class="cards-row">
+        <h2>1. КУПИТЬ ИЛИ ПОСМОТРЕТЬ ЖИВОТНЫХ</h2>
+        <div class="row">
             <div class="card">
-                <img src="https://flaticon.com" alt="Хряк" class="card-img">
-                <h3>Хряк Борис (Мидл)</h3>
-                <p>Жрет за троих, спит в грязи, думает, что копит на отпуск в Геленджике. КПД: 140 кг живого веса.</p>
-                <a href="meat.html" class="btn">Оформить путевку</a>
+                <img src="pig.jpg" alt="Свинья" class="card-img">
+                <h3>Хряк «Депутат»</h3>
+                <p>Вес: 180 кг. Ничего не делает, много ест, громко хрюкает при виде бюджета.</p>
+                <div class="price">Цена: 15 000 руб.</div>
+                <a href="#buy" class="btn">КУПИТЬ СВИНЬЮ</a>
             </div>
 
             <div class="card">
-                <img src="https://flaticon.com" alt="Корова" class="card-img">
-                <h3>Корова Зина (Тимлид)</h3>
-                <p>Работает за пучок сена без выходных и ДМС. На вопрос о пенсии грустно мычит и дает еще 10 литров.</p>
-                <a href="meat.html" class="btn">Повысить план</a>
-            </div>
-
-            <div class="card">
-                <img src="https://flaticon.com" alt="Курица" class="card-img">
-                <h3>Курица Клара (Стажер)</h3>
-                <p>Несет яйца под жестким дедлайном. Уверена, что бульон — это просто элитный спа-салон с джакузи.</p>
-                <a href="meat.html" class="btn">Отправить в спа</a>
+                <img src="cow.jpg" alt="Корова" class="card-img">
+                <h3>Корова «Бурёнка-Халк»</h3>
+                <p>Дает молоко сразу со вкусом сгущенки. Бодает коллекторов без предупреждения.</p>
+                <div class="price">Цена: 45 000 руб.</div>
+                <a href="#buy" class="btn">КУПИТЬ КОРОВУ</a>
             </div>
             <div class="clear"></div>
+        </div>
+
+        <h2 id="stroyka">2. НЕДВИЖИМОСТЬ И КОРМА</h2>
+        <div class="row">
+            <div class="card">
+                <img src="saray.jpg" alt="Сарай" class="card-img">
+                <h3>Элитный Сарай «Рублевка»</h3>
+                <p>Дырявая крыша, вид на навозную кучу, евроремонт из горбыля. Вмещает 10 хряков.</p>
+                <div class="price">Цена: 99 999 руб.</div>
+                <a href="#buy" class="btn">КУПИТЬ САРАЙ</a>
+            </div>
+
+            <div class="card">
+                <img src="seno.jpg" alt="Сено" class="card-img">
+                <h3>Тюк Сена «Премиум»</h3>
+                <p>Прошлогодняя трава с обочины трассы. Свиньи думают, что это салат Цезарь.</p>
+                <div class="price">Цена: 500 руб.</div>
+                <a href="#buy" class="btn">ЗАКАЗАТЬ СЕНО</a>
+            </div>
+            <div class="clear"></div>
+        </div>
+
+        <h2 id="stavki">3. ТОТАЛИЗАТОР: ЗАБЕГ В ГРЯЗИ</h2>
+        <div class="bet-box">
+            <p>Сделай ставку на того, кто первым добежит до корыта! Коэффициенты обновляются каждую секунду.</p>
+            <table class="bet-table">
+                <tr>
+                    <th>Участник забега</th>
+                    <th>Состояние</th>
+                    <th>Коэффициент</th>
+                    <th>Действие</th>
+                </tr>
+                <tr>
+                    <td>Хряк «Турбо-Пятачок»</td>
+                    <td>После трех ведер картошки</td>
+                    <td>1.85</td>
+                    <td><a href="#bet1" class="btn-small">ПОСТАВИТЬ 1000 ₽</a></td>
+                </tr>
+                <tr>
+                    <td>Гусь «Анатолий»</td>
+                    <td>В ярости, шипит на всех</td>
+                    <td>3.40</td>
+                    <td><a href="#bet2" class="btn-small">ПОСТАВИТЬ 1000 ₽</a></td>
+                </tr>
+                <tr>
+                    <td>Баран «Иннокентий»</td>
+                    <td>Перепутал направление</td>
+                    <td>12.0</td>
+                    <td><a href="#bet3" class="btn-small">ПОСТАВИТЬ 1000 ₽</a></td>
+                </tr>
+            </table>
         </div>
     </div>
 
     <div id="footer">
-        <p>© 2026 ООО «Свинский Капитализм». Ни одно животное не пострадало до момента ужина.</p>
+        <p>ПОДПОЛЬНЫЙ ХЛЕВ • 2026 • Минздрав и ветеринары предупреждают: ставки на гусей вызывают зависимость.</p>
     </div>
 
 </body>
