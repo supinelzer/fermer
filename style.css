@@ -1,13 +1,14 @@
 body {
     margin: 0;
     padding: 0;
-    font-family: 'Comic Sans MS', 'Arial', sans-serif;
-    background-color: #2b1d0e;
-    color: #fff5e6;
+    font-family: Impact, 'Arial Black', sans-serif;
+    background-color: #181c14;
+    color: #e2e8d5;
+    letter-spacing: 0.5px;
 }
 
 .container {
-    width: 1000px;
+    width: 960px;
     margin: 0 auto;
 }
 
@@ -16,25 +17,24 @@ body {
 }
 
 #header {
-    background-color: #ff66a3;
-    border-bottom: 5px dashed #4d001f;
+    background-color: #2c3524;
+    border-bottom: 4px solid #ff5500;
     padding: 15px 0;
 }
 
 .logo {
     float: left;
-    font-size: 22px;
-    font-weight: bold;
-    color: #4d001f;
+    font-size: 26px;
+    color: #ff5500;
     line-height: 45px;
-    text-transform: uppercase;
 }
 
 .logo-img {
-    width: 42px;
-    height: 42px;
+    width: 45px;
+    height: 45px;
     vertical-align: middle;
-    margin-right: 8px;
+    margin-right: 10px;
+    border: 2px solid #ff5500;
 }
 
 .menu {
@@ -51,99 +51,163 @@ body {
 
 .menu a {
     display: block;
-    background-color: #4d001f;
-    color: #ffcc00;
+    background-color: #181c14;
+    color: #e2e8d5;
     text-decoration: none;
-    font-weight: bold;
-    font-size: 14px;
-    padding: 10px 15px;
-    border: 2px solid #ffcc00;
-    border-radius: 15px;
+    font-size: 16px;
+    padding: 10px 18px;
+    border: 2px solid #5c6b4d;
 }
 
 .menu a:hover {
-    background-color: #ffcc00;
-    color: #4d001f;
+    background-color: #ff5500;
+    color: #000000;
+    border-color: #ff5500;
 }
 
 .menu a.active {
-    background-color: #66cc00;
+    background-color: #ff5500;
     color: #000000;
-    border-color: #000000;
+    border-color: #ff5500;
 }
 
 #content {
-    padding: 35px 0;
+    padding: 25px 0;
     text-align: center;
 }
 
 h1 {
-    color: #ff66a3;
-    font-size: 30px;
-    text-transform: uppercase;
-    margin-bottom: 10px;
+    color: #ff5500;
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #a3c266;
+    font-size: 24px;
+    border-bottom: 2px solid #3d4a32;
+    padding-bottom: 8px;
+    margin-top: 40px;
+    text-align: left;
 }
 
 .subtitle {
-    color: #d9b38c;
-    font-size: 16px;
-    margin-bottom: 35px;
+    font-family: Arial, sans-serif;
+    color: #9ba88d;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.row {
+    margin-top: 20px;
 }
 
 .card {
     float: left;
-    width: 280px;
-    background-color: #3d2914;
-    border: 3px solid #ff66a3;
-    border-radius: 20px;
+    width: 430px;
+    background-color: #23291d;
+    border: 3px solid #48543c;
     padding: 15px;
-    margin: 0 11px;
+    margin: 0 10px;
+    text-align: center;
 }
 
 .card-img {
-    width: 110px;
-    height: 110px;
-    background-color: #ff99c2;
-    border: 3px solid #4d001f;
-    border-radius: 50%;
-    padding: 10px;
+    width: 220px;
+    height: 160px;
+    object-fit: cover;
+    border: 3px solid #ff5500;
+    background-color: #11140e;
 }
 
 .card h3 {
-    color: #66cc00;
-    margin: 15px 0 10px 0;
-    font-size: 19px;
+    color: #ffffff;
+    font-size: 22px;
+    margin: 12px 0 8px 0;
 }
 
 .card p {
+    font-family: Arial, sans-serif;
     font-size: 14px;
-    color: #f2e6d9;
-    height: 75px;
+    color: #b8c4ab;
+    height: 45px;
+}
+
+.price {
+    font-size: 20px;
+    color: #a3c266;
+    margin: 10px 0;
 }
 
 .btn {
     display: inline-block;
-    background-color: #cc0000;
-    color: #ffffff;
+    background-color: #ff5500;
+    color: #000000;
     text-decoration: none;
-    font-weight: bold;
-    padding: 10px 20px;
-    border: 2px solid #ffcc00;
-    border-radius: 10px;
-    margin-top: 10px;
-    text-transform: uppercase;
+    font-size: 17px;
+    padding: 10px 25px;
+    border: 2px solid #000000;
 }
 
 .btn:hover {
-    background-color: #ff1a1a;
+    background-color: #ff7733;
+}
+
+.bet-box {
+    background-color: #23291d;
+    border: 3px solid #ff5500;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.bet-box p {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.bet-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+}
+
+.bet-table th {
+    background-color: #36402c;
+    color: #ff5500;
+    padding: 12px;
+    border: 1px solid #5c6b4d;
+    font-family: Impact, sans-serif;
+    font-size: 17px;
+}
+
+.bet-table td {
+    padding: 12px;
+    border: 1px solid #5c6b4d;
+    font-size: 14px;
+}
+
+.btn-small {
+    display: inline-block;
+    background-color: #a3c266;
+    color: #000000;
+    text-decoration: none;
+    font-family: Impact, sans-serif;
+    padding: 6px 14px;
+    font-size: 14px;
+}
+
+.btn-small:hover {
+    background-color: #ff5500;
 }
 
 #footer {
-    background-color: #1a1108;
-    border-top: 3px solid #ff66a3;
+    background-color: #11140e;
+    border-top: 3px solid #3d4a32;
     text-align: center;
     padding: 15px 0;
     margin-top: 40px;
+    font-family: Arial, sans-serif;
     font-size: 13px;
-    color: #99734d;
+    color: #76826a;
 }
