@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>ПОДПОЛЬНЫЙ ХЛЕВ — Биржа скота и ставок</title>
+    <title>ПОДПОЛЬНЫЙ ХЛЕВ — Каталог скота и Казино-рулетка</title>
     <link rel="stylesheet" type="text/css" href="style.css">
 </head>
 <body>
@@ -11,48 +11,90 @@
         <div class="container">
             <div class="logo">
                 <img src="logo.jpg" alt="Лого" class="logo-img">
-                <span>ПОДПОЛЬНЫЙ ХЛЕВ 24/7</span>
+                <span>ПОДПОЛЬНЫЙ ХЛЕВ</span>
             </div>
 
             <ul class="menu">
-                <li><a href="index.html" class="active">Скотный двор</a></li>
+                <li><a href="#pigs">Свиньи</a></li>
+                <li><a href="#cows">Коровы</a></li>
+                <li><a href="#birds">Птица</a></li>
                 <li><a href="#stroyka">Сараи и Сено</a></li>
-                <li><a href="#stavki">Свиные бега</a></li>
+                <li><a href="#casino" class="active">Рулетка</a></li>
             </ul>
             <div class="clear"></div>
         </div>
     </div>
 
     <div id="content" class="container">
-        <h1>ЧЕРНЫЙ РЫНОК ЖИВОТНОВОДСТВА</h1>
-        <p class="subtitle">Покупай скот, бери сараи в лизинг и ставь последние деньги на забег хряков.</p>
+        <h1>КАТАЛОГ ЖИВОТНЫХ И ПОДПОЛЬНОЕ КАЗИНО</h1>
+        <p class="subtitle">Выбирай породу, покупай недвижимость в грязи и крути барабан удачи на последние комбикорма.</p>
 
-        <h2>1. КУПИТЬ ИЛИ ПОСМОТРЕТЬ ЖИВОТНЫХ</h2>
+        <h2 id="pigs">КАТАЛОГ 1: РАЗНОВИДНОСТИ СВИНЕЙ</h2>
         <div class="row">
             <div class="card">
-                <img src="pig.jpg" alt="Свинья" class="card-img">
-                <h3>Хряк «Депутат»</h3>
-                <p>Вес: 180 кг. Ничего не делает, много ест, громко хрюкает при виде бюджета.</p>
+                <img src="pig1.jpg" alt="Хряк" class="card-img">
+                <h3>Хряк «Депутат» (Беконный)</h3>
+                <p>Вес: 190 кг. Спит 22 часа в сутки, остальное время требует дотаций из корыта.</p>
                 <div class="price">Цена: 15 000 руб.</div>
-                <a href="#buy" class="btn">КУПИТЬ СВИНЬЮ</a>
+                <a href="#buy" class="btn">КУПИТЬ ХРЯКА</a>
             </div>
 
             <div class="card">
-                <img src="cow.jpg" alt="Корова" class="card-img">
-                <h3>Корова «Бурёнка-Халк»</h3>
-                <p>Дает молоко сразу со вкусом сгущенки. Бодает коллекторов без предупреждения.</p>
-                <div class="price">Цена: 45 000 руб.</div>
-                <a href="#buy" class="btn">КУПИТЬ КОРОВУ</a>
+                <img src="pig2.jpg" alt="Мини-пиг" class="card-img">
+                <h3>Мини-пиг «Олигарх» (Карликовый)</h3>
+                <p>Вес: 12 кг. Ест только трюфели, носит золотую цепь, смотрит на фермера с презрением.</p>
+                <div class="price">Цена: 85 000 руб.</div>
+                <a href="#buy" class="btn">КУПИТЬ МИНИ-ПИГА</a>
             </div>
             <div class="clear"></div>
         </div>
 
-        <h2 id="stroyka">2. НЕДВИЖИМОСТЬ И КОРМА</h2>
+        <h2 id="cows">КАТАЛОГ 2: РАЗНОВИДНОСТИ КОРОВ</h2>
+        <div class="row">
+            <div class="card">
+                <img src="cow1.jpg" alt="Корова" class="card-img">
+                <h3>Корова «Бурёнка-Халк» (Мясная)</h3>
+                <p>Жмет от груди трактор «Беларус». Дает молоко жирностью 99%, которое можно резать ножом.</p>
+                <div class="price">Цена: 45 000 руб.</div>
+                <a href="#buy" class="btn">КУПИТЬ КОРОВУ</a>
+            </div>
+
+            <div class="card">
+                <img src="cow2.jpg" alt="Буйвол" class="card-img">
+                <h3>Бык «Коллектор» (Боевой)</h3>
+                <p>Идеален для охраны огорода. Бесплатно выбивает долги из соседей по даче.</p>
+                <div class="price">Цена: 60 000 руб.</div>
+                <a href="#buy" class="btn">КУПИТЬ БЫКА</a>
+            </div>
+            <div class="clear"></div>
+        </div>
+
+        <h2 id="birds">КАТАЛОГ 3: БОЕВАЯ И НЕСУЩАЯ ПТИЦА</h2>
+        <div class="row">
+            <div class="card">
+                <img src="bird1.jpg" alt="Курица" class="card-img">
+                <h3>Курица «Клара» (Киборг-несушка)</h3>
+                <p>Несет яйца со скоростью пулемета. Иногда случайно выдает яйца Фаберже.</p>
+                <div class="price">Цена: 3 500 руб.</div>
+                <a href="#buy" class="btn">КУПИТЬ КУРИЦУ</a>
+            </div>
+
+            <div class="card">
+                <img src="bird2.jpg" alt="Гусь" class="card-img">
+                <h3>Гусь «Анатолий» (Берсерк)</h3>
+                <p>Не боится никого. Шипит на налоговую, кусает за пятки любого, кто зайдет во двор.</p>
+                <div class="price">Цена: 9 000 руб.</div>
+                <a href="#buy" class="btn">КУПИТЬ ГУСЯ</a>
+            </div>
+            <div class="clear"></div>
+        </div>
+
+        <h2 id="stroyka">КАТАЛОГ 4: САРАИ И СЕНО</h2>
         <div class="row">
             <div class="card">
                 <img src="saray.jpg" alt="Сарай" class="card-img">
                 <h3>Элитный Сарай «Рублевка»</h3>
-                <p>Дырявая крыша, вид на навозную кучу, евроремонт из горбыля. Вмещает 10 хряков.</p>
+                <p>Дырявая крыша, панорамный вид на навозную кучу, евроремонт из горбыля.</p>
                 <div class="price">Цена: 99 999 руб.</div>
                 <a href="#buy" class="btn">КУПИТЬ САРАЙ</a>
             </div>
@@ -60,48 +102,65 @@
             <div class="card">
                 <img src="seno.jpg" alt="Сено" class="card-img">
                 <h3>Тюк Сена «Премиум»</h3>
-                <p>Прошлогодняя трава с обочины трассы. Свиньи думают, что это салат Цезарь.</p>
+                <p>Сухая трава с обочины трассы. Животные думают, что это элитный салат из ресторана.</p>
                 <div class="price">Цена: 500 руб.</div>
                 <a href="#buy" class="btn">ЗАКАЗАТЬ СЕНО</a>
             </div>
             <div class="clear"></div>
         </div>
 
-        <h2 id="stavki">3. ТОТАЛИЗАТОР: ЗАБЕГ В ГРЯЗИ</h2>
-        <div class="bet-box">
-            <p>Сделай ставку на того, кто первым добежит до корыта! Коэффициенты обновляются каждую секунду.</p>
-            <table class="bet-table">
-                <tr>
-                    <th>Участник забега</th>
-                    <th>Состояние</th>
-                    <th>Коэффициент</th>
-                    <th>Действие</th>
-                </tr>
-                <tr>
-                    <td>Хряк «Турбо-Пятачок»</td>
-                    <td>После трех ведер картошки</td>
-                    <td>1.85</td>
-                    <td><a href="#bet1" class="btn-small">ПОСТАВИТЬ 1000 ₽</a></td>
-                </tr>
-                <tr>
-                    <td>Гусь «Анатолий»</td>
-                    <td>В ярости, шипит на всех</td>
-                    <td>3.40</td>
-                    <td><a href="#bet2" class="btn-small">ПОСТАВИТЬ 1000 ₽</a></td>
-                </tr>
-                <tr>
-                    <td>Баран «Иннокентий»</td>
-                    <td>Перепутал направление</td>
-                    <td>12.0</td>
-                    <td><a href="#bet3" class="btn-small">ПОСТАВИТЬ 1000 ₽</a></td>
-                </tr>
-            </table>
+        <h2 id="casino">КАЗИНО-РУЛЕТКА «КРУТИ КОПЫТО»</h2>
+        <div class="casino-box">
+            <p class="balance-text">Ваш баланс: <span id="balance">10000</span> руб.</p>
+            <p>Выберите сектор и крутите барабан! Ставка за 1 вращение — 1000 руб.</p>
+            
+            <div class="roulette-screen" id="wheel-result">НАЖМИТЕ КНОПКУ ЧТОБЫ КРУТИТЬ!</div>
+
+            <div class="casino-controls">
+                <button class="btn-casino red" onclick="spinRoulette('Красная Свинья')">СТАВКА НА КРАСНУЮ СВИНЬЮ (x2)</button>
+                <button class="btn-casino black" onclick="spinRoulette('Черный Хряк')">СТАВКА НА ЧЕРНОГО ХРЯКА (x2)</button>
+                <button class="btn-casino green" onclick="spinRoulette('Зеленый Навоз')">ЗЕРО: ЗЕЛЕНЫЙ НАВОЗ (x10)</button>
+            </div>
         </div>
     </div>
 
     <div id="footer">
-        <p>ПОДПОЛЬНЫЙ ХЛЕВ • 2026 • Минздрав и ветеринары предупреждают: ставки на гусей вызывают зависимость.</p>
+        <p>ПОДПОЛЬНЫЙ ХЛЕВ • 2026 • Все права свиней защищены (до ближайших шашлыков).</p>
     </div>
+
+    <script>
+        var money = 10000;
+
+        function spinRoulette(userChoice) {
+            if (money < 1000) {
+                document.getElementById("wheel-result").innerHTML = "ДЕНЬГИ КОНЧИЛИСЬ! ПРОДАЙТЕ САРАЙ ИЛИ ПОЧКУ ХРЯКА!";
+                return;
+            }
+
+            money = money - 1000;
+            var sectors = ["Красная Свинья", "Черный Хряк", "Красная Свинья", "Черный Хряк", "Зеленый Навоз"];
+            var randomIndex = Math.floor(Math.random() * sectors.length);
+            var winSector = sectors[randomIndex];
+
+            var message = "Выпало: " + winSector + ". ";
+
+            if (userChoice === winSector) {
+                if (winSector === "Зеленый Навоз") {
+                    money = money + 10000;
+                    message = message + "ДЖЕКПОТ! Вы выиграли 10 000 руб.!";
+                } else {
+                    money = money + 2000;
+                    message = message + "ПОБЕДА! Вы выиграли 2 000 руб.!";
+                }
+            } else {
+                message = message + "ПРОИГРЫШ! Ставка ушла в пользу свиней.";
+            }
+
+            document.getElementById("balance").innerHTML = money;
+            document.getElementById("wheel-result").innerHTML = message;
+        }
+    </script>
 
 </body>
 </html>
+
