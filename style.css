@@ -1,0 +1,149 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Comic Sans MS', 'Arial', sans-serif;
+    background-color: #2b1d0e;
+    color: #fff5e6;
+}
+
+.container {
+    width: 1000px;
+    margin: 0 auto;
+}
+
+.clear {
+    clear: both;
+}
+
+#header {
+    background-color: #ff66a3;
+    border-bottom: 5px dashed #4d001f;
+    padding: 15px 0;
+}
+
+.logo {
+    float: left;
+    font-size: 22px;
+    font-weight: bold;
+    color: #4d001f;
+    line-height: 45px;
+    text-transform: uppercase;
+}
+
+.logo-img {
+    width: 42px;
+    height: 42px;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+.menu {
+    float: right;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu li {
+    float: left;
+    margin-left: 10px;
+}
+
+.menu a {
+    display: block;
+    background-color: #4d001f;
+    color: #ffcc00;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 10px 15px;
+    border: 2px solid #ffcc00;
+    border-radius: 15px;
+}
+
+.menu a:hover {
+    background-color: #ffcc00;
+    color: #4d001f;
+}
+
+.menu a.active {
+    background-color: #66cc00;
+    color: #000000;
+    border-color: #000000;
+}
+
+#content {
+    padding: 35px 0;
+    text-align: center;
+}
+
+h1 {
+    color: #ff66a3;
+    font-size: 30px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #d9b38c;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+.card {
+    float: left;
+    width: 280px;
+    background-color: #3d2914;
+    border: 3px solid #ff66a3;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 0 11px;
+}
+
+.card-img {
+    width: 110px;
+    height: 110px;
+    background-color: #ff99c2;
+    border: 3px solid #4d001f;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.card h3 {
+    color: #66cc00;
+    margin: 15px 0 10px 0;
+    font-size: 19px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #f2e6d9;
+    height: 75px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #cc0000;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: 2px solid #ffcc00;
+    border-radius: 10px;
+    margin-top: 10px;
+    text-transform: uppercase;
+}
+
+.btn:hover {
+    background-color: #ff1a1a;
+}
+
+#footer {
+    background-color: #1a1108;
+    border-top: 3px solid #ff66a3;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    font-size: 13px;
+    color: #99734d;
+}
