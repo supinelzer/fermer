@@ -10,16 +10,14 @@
     <div id="header">
         <div class="container">
             <div class="logo">
-                <img id="section-icon" src="pig.jpg" alt="Лого" class="logo-img">
+                <img id="section-icon" src="logo.jpg" alt="Лого" class="logo-img">
                 <span>ПОДПОЛЬНЫЙ ХЛЕВ</span>
             </div>
 
             <ul class="menu">
-                <li><a href="#pigs" class="active" onclick="openTab(event, 'pigs', 'pig.jpg')">Свиньи</a></li>
-                <li><a href="#cows" onclick="openTab(event, 'cows', 'cow.jpg')">Коровы</a></li>
-                <li><a href="#birds" onclick="openTab(event, 'birds', 'bird.jpg')">Птица</a></li>
-                <li><a href="#stroyka" onclick="openTab(event, 'stroyka', 'logo.jpg')">Сараи и Сено</a></li>
-                <li><a href="#casino" onclick="openTab(event, 'casino', 'logo.jpg')">Рулетка</a></li>
+                <li><a href="#animals" class="active" onclick="openTab(event, 'animals', 'logo.jpg', this)">Животные</a></li>
+                <li><a href="#stroyka" onclick="openTab(event, 'stroyka', 'logo.jpg', this)">Сараи и Сено</a></li>
+                <li><a href="#casino" onclick="openTab(event, 'casino', 'logo.jpg', this)">Рулетка</a></li>
             </ul>
             <div class="clear"></div>
         </div>
@@ -29,8 +27,38 @@
         <h1>КАТАЛОГ ЖИВОТНЫХ И ПОДПОЛЬНОЕ КАЗИНО</h1>
         <p class="subtitle">Выбирай породу, покупай недвижимость в грязи и крути барабан удачи на последние комбикорма.</p>
 
-        <div id="pigs" class="tab-section active-section">
-            <h2>КАТАЛОГ 1: РАЗНОВИДНОСТИ СВИНЕЙ</h2>
+        <div id="animals" class="tab-section active-section">
+            <h2>ВЫБЕРИТЕ КАТАЛОГ ЖИВОТНЫХ</h2>
+            <div class="row">
+                <div class="card catalog-card">
+                    <img src="pig.jpg" alt="Свиньи" class="card-img">
+                    <h3>СВИНОЙ КАТАЛОГ</h3>
+                    <p>Элитные хряки и карликовые мини-пиги для грязевых ванн.</p>
+                    <a href="#pigs" class="btn" onclick="openCatalog(event, 'pigs', 'pig.jpg')">ОТКРЫТЬ КАТАЛОГ</a>
+                </div>
+
+                <div class="card catalog-card">
+                    <img src="cow.jpg" alt="Коровы" class="card-img">
+                    <h3>КОРОВИЙ КАТАЛОГ</h3>
+                    <p>Боевые быки-коллекторы и молочные буренки-тяжеловесы.</p>
+                    <a href="#cows" class="btn" onclick="openCatalog(event, 'cows', 'cow.jpg')">ОТКРЫТЬ КАТАЛОГ</a>
+                </div>
+
+                <div class="card catalog-card">
+                    <img src="bird.jpg" alt="Птица" class="card-img">
+                    <h3>ПТИЧИЙ КАТАЛОГ</h3>
+                    <p>Боевые гуси-берсерки и киборги-несушки высокой скорости.</p>
+                    <a href="#birds" class="btn" onclick="openCatalog(event, 'birds', 'bird.jpg')">ОТКРЫТЬ КАТАЛОГ</a>
+                </div>
+                <div class="clear"></div>
+            </div>
+        </div>
+
+        <div id="pigs" class="tab-section">
+            <h2>
+                КАТАЛОГ 1: РАЗНОВИДНОСТИ СВИНЕЙ
+                <a href="#animals" class="back-btn" onclick="openCatalog(event, 'animals', 'logo.jpg')">← НАЗАД К ЖИВОТНЫМ</a>
+            </h2>
             <div class="row">
                 <div class="card">
                     <img src="pig1.jpg" alt="Хряк" class="card-img">
@@ -52,7 +80,10 @@
         </div>
 
         <div id="cows" class="tab-section">
-            <h2>КАТАЛОГ 2: РАЗНОВИДНОСТИ КОРОВ</h2>
+            <h2>
+                КАТАЛОГ 2: РАЗНОВИДНОСТИ КОРОВ
+                <a href="#animals" class="back-btn" onclick="openCatalog(event, 'animals', 'logo.jpg')">← НАЗАД К ЖИВОТНЫМ</a>
+            </h2>
             <div class="row">
                 <div class="card">
                     <img src="cow1.jpg" alt="Корова" class="card-img">
@@ -74,7 +105,10 @@
         </div>
 
         <div id="birds" class="tab-section">
-            <h2>КАТАЛОГ 3: БОЕВАЯ И НЕСУЩАЯ ПТИЦА</h2>
+            <h2>
+                КАТАЛОГ 3: БОЕВАЯ И НЕСУЩАЯ ПТИЦА
+                <a href="#animals" class="back-btn" onclick="openCatalog(event, 'animals', 'logo.jpg')">← НАЗАД К ЖИВОТНЫМ</a>
+            </h2>
             <div class="row">
                 <div class="card">
                     <img src="bird1.jpg" alt="Курица" class="card-img">
@@ -121,14 +155,25 @@
             <h2>КАЗИНО-РУЛЕТКА «КРУТИ КОПЫТО»</h2>
             <div class="casino-box">
                 <p class="balance-text">Ваш баланс: <span id="balance">10000</span> руб.</p>
-                <p>Выберите сектор и крутите барабан! Ставка за 1 вращение — 1000 руб.</p>
-                
-                <div class="roulette-screen" id="wheel-result">НАЖМИТЕ КНОПКУ ЧТОБЫ КРУТИТЬ!</div>
+                <p>Ставка за 1 вращение — 1000 руб.</p>
 
-                <div class="casino-controls">
-                    <button class="btn-casino red" onclick="spinRoulette('Красная Свинья')">СТАВКА НА КРАСНУЮ СВИНЬЮ (x2)</button>
-                    <button class="btn-casino black" onclick="spinRoulette('Черный Хряк')">СТАВКА НА ЧЕРНОГО ХРЯКА (x2)</button>
-                    <button class="btn-casino green" onclick="spinRoulette('Зеленый Навоз')">ЗЕРО: ЗЕЛЕНЫЙ НАВОЗ (x10)</button>
+                <div id="start-game-area">
+                    <button class="btn-play" onclick="showWheel()">СЫГРАТЬ</button>
+                </div>
+
+                <div id="wheel-game-area" class="hidden">
+                    <div class="wheel-wrapper">
+                        <div class="wheel-pointer">▼</div>
+                        <div id="roulette-wheel" class="wheel"></div>
+                    </div>
+
+                    <div class="roulette-screen" id="wheel-result">ВЫБЕРИТЕ ЦВЕТ, ЧТОБЫ КРУТИТЬ КОЛЕСО!</div>
+
+                    <div class="casino-controls">
+                        <button class="btn-casino red" onclick="spinRoulette('Красная Свинья')">КРАСНАЯ СВИНЬЯ (x2)</button>
+                        <button class="btn-casino black" onclick="spinRoulette('Черный Хряк')">ЧЕРНЫЙ ХРЯК (x2)</button>
+                        <button class="btn-casino green" onclick="spinRoulette('Зеленый Навоз')">ЗЕЛЕНЫЙ НАВОЗ (x10)</button>
+                    </div>
                 </div>
             </div>
         </div>
@@ -139,7 +184,7 @@
     </div>
 
     <script>
-        function openTab(event, sectionId, iconFile) {
+        function openTab(event, sectionId, iconFile, clickedLink) {
             event.preventDefault();
 
             var sections = document.getElementsByClassName("tab-section");
@@ -153,43 +198,90 @@
             }
 
             document.getElementById(sectionId).classList.add("active-section");
-            event.currentTarget.classList.add("active");
+            clickedLink.classList.add("active");
             document.getElementById("section-icon").src = iconFile;
         }
 
+        function openCatalog(event, catalogId, iconFile) {
+            event.preventDefault();
+
+            var sections = document.getElementsByClassName("tab-section");
+            for (var i = 0; i < sections.length; i++) {
+                sections[i].classList.remove("active-section");
+            }
+
+            document.getElementById(catalogId).classList.add("active-section");
+            document.getElementById("section-icon").src = iconFile;
+        }
+
+               function showWheel() {
+            document.getElementById("start-game-area").classList.add("hidden");
+            document.getElementById("wheel-game-area").classList.remove("hidden");
+        }
+
         var money = 10000;
+        var currentAngle = 0;
+        var isSpinning = false;
 
         function spinRoulette(userChoice) {
+            if (isSpinning) {
+                return;
+            }
+
             if (money < 1000) {
                 document.getElementById("wheel-result").innerHTML = "ДЕНЬГИ КОНЧИЛИСЬ! ПРОДАЙТЕ САРАЙ ИЛИ ПОЧКУ ХРЯКА!";
                 return;
             }
 
+            isSpinning = true;
             money = money - 1000;
-            var sectors = ["Красная Свинья", "Черный Хряк", "Красная Свинья", "Черный Хряк", "Зеленый Навоз"];
-            var randomIndex = Math.floor(Math.random() * sectors.length);
-            var winSector = sectors[randomIndex];
-
-            var message = "Выпало: " + winSector + ". ";
-
-            if (userChoice === winSector) {
-                if (winSector === "Зеленый Навоз") {
-                    money = money + 10000;
-                    message = message + "ДЖЕКПОТ! Вы выиграли 10 000 руб.!";
-                } else {
-                    money = money + 2000;
-                    message = message + "ПОБЕДА! Вы выиграли 2 000 руб.!";
-                }
-            } else {
-                message = message + "ПРОИГРЫШ! Ставка ушла в пользу свиней.";
-            }
-
             document.getElementById("balance").innerHTML = money;
-            document.getElementById("wheel-result").innerHTML = message;
+            document.getElementById("wheel-result").innerHTML = "КОЛЕСО КРУТИТСЯ...";
+
+            var sectors = [
+                { name: "Зеленый Навоз", min: 5, max: 67 },
+                { name: "Красная Свинья", min: 77, max: 139 },
+                { name: "Черный Хряк", min: 149, max: 211 },
+                { name: "Красная Свинья", min: 221, max: 283 },
+                { name: "Черный Хряк", min: 293, max: 355 }
+            ];
+
+            var randomIndex = Math.floor(Math.random() * sectors.length);
+            var chosenSector = sectors[randomIndex];
+
+            var sectorAngle = Math.floor(Math.random() * (chosenSector.max - chosenSector.min + 1)) + chosenSector.min;
+            var targetStop = (360 - sectorAngle) % 360;
+            var currentMod = currentAngle % 360;
+            var extraTurn = (targetStop - currentMod + 360) % 360;
+
+            currentAngle = currentAngle + 1800 + extraTurn;
+
+            var wheel = document.getElementById("roulette-wheel");
+            wheel.style.transform = "rotate(" + currentAngle + "deg)";
+
+            setTimeout(function() {
+                var winSector = chosenSector.name;
+                var message = "Выпало: " + winSector + ". ";
+
+                if (userChoice === winSector) {
+                    if (winSector === "Зеленый Навоз") {
+                        money = money + 10000;
+                        message = message + "ДЖЕКПОТ! Вы выиграли 10 000 руб.!";
+                    } else {
+                        money = money + 2000;
+                        message = message + "ПОБЕДА! Вы выиграли 2 000 руб.!";
+                    }
+                } else {
+                    message = message + "ПРОИГРЫШ! Ставка ушла в пользу свиней.";
+                }
+
+                document.getElementById("balance").innerHTML = money;
+                document.getElementById("wheel-result").innerHTML = message;
+                isSpinning = false;
+            }, 3100);
         }
     </script>
 
 </body>
 </html>
-
 
