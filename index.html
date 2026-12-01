@@ -164,7 +164,20 @@
                 <div id="wheel-game-area" class="hidden">
                     <div class="wheel-wrapper">
                         <div class="wheel-pointer">▼</div>
-                        <div id="roulette-wheel" class="wheel"></div>
+                        <svg id="roulette-wheel" class="wheel-svg" viewBox="0 0 200 200">
+                            <!-- Сектор 1: Зеленый (0 - 72 град) -->
+                            <path d="M100,100 L100,0 A100,100 0 0,1 195.1,69.1 Z" fill="#2d862d" stroke="#ff5500" stroke-width="2"></path>
+                            <!-- Сектор 2: Красный (72 - 144 град) -->
+                            <path d="M100,100 L195.1,69.1 A100,100 0 0,1 158.8,180.9 Z" fill="#b30000" stroke="#ff5500" stroke-width="2"></path>
+                            <!-- Сектор 3: Черный (144 - 216 град) -->
+                            <path d="M100,100 L158.8,180.9 A100,100 0 0,1 41.2,180.9 Z" fill="#1a1a1a" stroke="#ff5500" stroke-width="2"></path>
+                            <!-- Сектор 4: Красный (216 - 288 град) -->
+                            <path d="M100,100 L41.2,180.9 A100,100 0 0,1 4.9,69.1 Z" fill="#b30000" stroke="#ff5500" stroke-width="2"></path>
+                            <!-- Сектор 5: Черный (288 - 360 град) -->
+                            <path d="M100,100 L4.9,69.1 A100,100 0 0,1 100,0 Z" fill="#1a1a1a" stroke="#ff5500" stroke-width="2"></path>
+                            <!-- Центр колеса -->
+                            <circle cx="100" cy="100" r="18" fill="#11140e" stroke="#ff5500" stroke-width="3"></circle>
+                        </svg>
                     </div>
 
                     <div class="roulette-screen" id="wheel-result">ВЫБЕРИТЕ ЦВЕТ, ЧТОБЫ КРУТИТЬ КОЛЕСО!</div>
@@ -185,7 +198,7 @@
 
     <script>
         function openTab(event, sectionId, iconFile, clickedLink) {
-            event.preventDefault();
+event.preventDefault();
 
             var sections = document.getElementsByClassName("tab-section");
             for (var i = 0; i < sections.length; i++) {
@@ -214,7 +227,7 @@
             document.getElementById("section-icon").src = iconFile;
         }
 
-               function showWheel() {
+        function showWheel() {
             document.getElementById("start-game-area").classList.add("hidden");
             document.getElementById("wheel-game-area").classList.remove("hidden");
         }
@@ -239,11 +252,11 @@
             document.getElementById("wheel-result").innerHTML = "КОЛЕСО КРУТИТСЯ...";
 
             var sectors = [
-                { name: "Зеленый Навоз", min: 5, max: 67 },
-                { name: "Красная Свинья", min: 77, max: 139 },
-                { name: "Черный Хряк", min: 149, max: 211 },
-                { name: "Красная Свинья", min: 221, max: 283 },
-                { name: "Черный Хряк", min: 293, max: 355 }
+                { name: "Зеленый Навоз", min: 8, max: 64 },
+                { name: "Красная Свинья", min: 80, max: 136 },
+                { name: "Черный Хряк", min: 152, max: 208 },
+                { name: "Красная Свинья", min: 224, max: 280 },
+                { name: "Черный Хряк", min: 296, max: 352 }
             ];
 
             var randomIndex = Math.floor(Math.random() * sectors.length);
@@ -281,7 +294,4 @@
             }, 3100);
         }
     </script>
-
-</body>
-</html>
 
